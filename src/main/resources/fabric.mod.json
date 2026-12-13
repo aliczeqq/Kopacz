@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autokopacz",
+  "version": "1.0",
+  "name": "AutoKopacz",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autokopacz.AutoKopacz"] },
+  "mixins": ["autokopacz.mixins.json"],
+  "depends": { "minecraft": "1.20.4", "fabric-api": "*" }
+}
